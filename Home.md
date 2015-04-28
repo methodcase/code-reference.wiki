@@ -2,12 +2,12 @@
 The wiki of my every day coding.
 
 ##Webpack
-create a entry.js
+create an entry.js then type the code below then save.
 
     require ('./angular.js');
     require ('./angular-ui-router.js');
 
-create a bundle.js
+to create a bundle.js type this command
 
 `webpack ./entry.js bundle.js`
 
