@@ -36,6 +36,6 @@ create a bundle.js
 				});
 				res.on('end', function(){
 					var info = JSON.parse(body);
-					obj.callb(info)
+					callBack(info)
 				});
 			}, callBack);
