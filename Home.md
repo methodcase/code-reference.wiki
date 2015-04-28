@@ -9,7 +9,7 @@ create an entry.js then type the code below then save.
 
 to create a bundle.js type this command
 
-`webpack ./entry.js bundle.js`
+    webpack ./entry.js bundle.js
 
 ##Node.js http get callback
 
