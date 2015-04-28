@@ -10,7 +10,7 @@ create an entry.js then type the code below then save.
 to create a bundle.js type this command
 
     webpack ./entry.js bundle.js
-
+website: [http://webpack.github.io/docs/tutorials/getting-started/](http://webpack.github.io/docs/tutorials/getting-started/)
 ##Node.js http.get callback
 	var http = require('http');
 	var options = {
