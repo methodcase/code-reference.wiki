@@ -5,6 +5,7 @@ The wiki of my every day coding.
 create a entry.js
 
 `require ('./angular.js');
+
 require ('./angular-ui-router.js');`
 
 create a bundle.js
