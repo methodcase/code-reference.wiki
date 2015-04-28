@@ -11,7 +11,7 @@ to create a bundle.js type this command
 
     webpack ./entry.js bundle.js
 
-##Node.js http get callback
+##Node.js http.get callback
 	var http = require('http');
 	var options = {
 	'hostname': 'api.reddit.com',
