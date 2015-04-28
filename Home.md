@@ -12,7 +12,15 @@ to create a bundle.js type this command
     webpack ./entry.js bundle.js
 
 ##Node.js http get callback
-
+	var http = require('http');
+	var options = {
+	'hostname': 'api.reddit.com',
+	'port': 80,
+	'path': '/hot',
+	'method': 'GET',
+	'headers': {'user-agent': 'Mozilla/5.0'}
+	}
+	
 	var callBack = function(d){
 		d.data.children.map(function(a){
 			res.send(a.data.title);
