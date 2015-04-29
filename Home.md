@@ -39,7 +39,7 @@ website: [http://webpack.github.io/docs/tutorials/getting-started/](http://webpa
 		});
 	}, callBack);
 ##Angular http.get
-// Simple GET request example :
+    // Simple GET request example :
 	$http.get('/someUrl').
 	  success(function(data, status, headers, config) {
 	    // this callback will be called asynchronously
