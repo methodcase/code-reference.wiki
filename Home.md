@@ -45,7 +45,8 @@ website: [http://webpack.github.io/docs/tutorials/getting-started/](http://webpa
 	  error(function(data, status, headers, config) {
 	  });
 ## countWatchers
-counts the number of watchers in an angular app, paste anywhere on the page, then type `countWatchers()` on the browser console
+counts the number of watchers in an angular app, paste anywhere on the page, then type `countWatchers()` on the browser console.
+
     countWatchers = function() {
       var watchers, elementsWithScope, scope, i, len;
       watchers = 0;
