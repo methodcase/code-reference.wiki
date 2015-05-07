@@ -46,7 +46,6 @@ website: [http://webpack.github.io/docs/tutorials/getting-started/](http://webpa
 	  });
 ## countWatchers
 counts the number of watchers in an angular app, paste anywhere on the page, then type `countWatchers()` on the browser console
-
     countWatchers = function() {
       var watchers, elementsWithScope, scope, i, len;
       watchers = 0;
