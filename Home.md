@@ -47,15 +47,15 @@ website: [http://webpack.github.io/docs/tutorials/getting-started/](http://webpa
 ## countWatchers
 counts the number of watchers in an angular app, just paste anywhere on your page
 
-  countWatchers = function() {
-    var watchers, elementsWithScope, scope, i, len;
-    watchers = 0;
-    elementsWithScope = document.querySelectorAll('.ng-scope');
-    for (i = 0, len = elementsWithScope.length; i < len; i++) {
-      scope = angular.element(elementsWithScope[i]).scope();
-      if (scope.$$watchers != null) {
-        watchers += scope.$$watchers.length; 
+    countWatchers = function() {
+      var watchers, elementsWithScope, scope, i, len;
+      watchers = 0;
+      elementsWithScope = document.querySelectorAll('.ng-scope');
+      for (i = 0, len = elementsWithScope.length; i < len; i++) {
+        scope = angular.element(elementsWithScope[i]).scope();
+        if (scope.$$watchers != null) {
+          watchers += scope.$$watchers.length; 
+        } 
       } 
-    } 
-    return watchers;
-  };
+      return watchers;
+    };
