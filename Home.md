@@ -59,6 +59,7 @@ counts the number of watchers in an angular app, paste anywhere on the page, the
       } 
       return watchers;
     };
+
 ## Random String using JavaScript
 
     Math.random().toString(36).substring(7);
