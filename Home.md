@@ -1,7 +1,7 @@
 #Welcome to the code-reference wiki!
 The wiki of my every day coding.
 
-## Leading zeroes on JavaScript
+## Leading zeroes in JavaScript
 
     ("0" + "4").slice(-2) //equals 04
     ("0" + "12").slice(-2) //equals 12
