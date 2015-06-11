@@ -1,6 +1,32 @@
 #Welcome to the code-reference wiki!
 The wiki of my every day coding.
 
+## Angular Custom Directives
+.directive('myCustom', function() {
+
+  function drawCustom(hr, mn){
+    return "<div>Hello Custom Directive</div>";
+  }
+
+  return {
+    restrict: "A",
+    template: "",
+    scope: {
+      info: '@',
+      mn: '@'
+    },
+    controller: function ($scope) {
+        // you controller logic goes here
+    },
+    link: function ($scope, element, attrs) {
+        // DOM manipulation and scope access available
+        console.log($scope.info)
+        element.html(drawCustom($scope.info, $scope.mn))
+
+    }
+  };
+
+When used <span myCustom/>
 ## Leading zeroes in JavaScript
 
     ("0" + "4").slice(-2) //equals 04
