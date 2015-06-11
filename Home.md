@@ -22,7 +22,7 @@ The wiki of my every day coding.
         console.log($scope.name)
         element.html(drawCustom($scope.name))
     }
-  };
+    };
 
     When used <span myCustom name="Batman"/>
 
