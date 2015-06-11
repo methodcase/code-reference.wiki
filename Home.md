@@ -4,17 +4,16 @@ The wiki of my every day coding.
 ## Angular Custom Directives
     .directive('myCustom', function() {
 
-  function drawCustom(hr, mn){
-    return "<div>Hello Custom Directive</div>";
-  }
+    function drawCustom(){
+      return "<div>Hello Custom Directive</div>";
+    }
 
-  return {
-    restrict: "A",
-    template: "",
-    scope: {
-      info: '@',
-      mn: '@'
-    },
+    return {
+      restrict: "A",
+      template: "",
+      scope: {
+        info: '@'      
+      },
     controller: function ($scope) {
         // you controller logic goes here
     },
@@ -22,7 +21,6 @@ The wiki of my every day coding.
         // DOM manipulation and scope access available
         console.log($scope.info)
         element.html(drawCustom($scope.info, $scope.mn))
-
     }
   };
 
