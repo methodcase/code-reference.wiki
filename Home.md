@@ -24,7 +24,7 @@ The wiki of my every day coding.
     }
   };
 
-When used <span myCustom/>
+    When used <span myCustom/>
 
 ## Leading zeroes in JavaScript
 
