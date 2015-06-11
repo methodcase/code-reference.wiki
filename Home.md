@@ -2,7 +2,7 @@
 The wiki of my every day coding.
 
 ## Angular Custom Directives
-.directive('myCustom', function() {
+    .directive('myCustom', function() {
 
   function drawCustom(hr, mn){
     return "<div>Hello Custom Directive</div>";
@@ -27,6 +27,7 @@ The wiki of my every day coding.
   };
 
 When used <span myCustom/>
+
 ## Leading zeroes in JavaScript
 
     ("0" + "4").slice(-2) //equals 04
