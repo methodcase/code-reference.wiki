@@ -4,8 +4,8 @@ The wiki of my every day coding.
 ## Angular Custom Directives
     .directive('myCustom', function() {
 
-    function drawCustom(){
-      return "<div>Hello Custom Directive</div>";
+    function drawCustom(info){
+      return "<div>Hello "+ info +"</div>";
     }
 
     return {
@@ -20,11 +20,11 @@ The wiki of my every day coding.
     link: function ($scope, element, attrs) {
         // DOM manipulation and scope access available
         console.log($scope.info)
-        element.html(drawCustom($scope.info, $scope.mn))
+        element.html(drawCustom($scope.info))
     }
   };
 
-    When used <span myCustom/>
+    When used <span myCustom="Batman"/>
 
 ## Leading zeroes in JavaScript
 
