@@ -4,27 +4,27 @@ The wiki of my every day coding.
 ## Angular Custom Directives
     .directive('myCustom', function() {
 
-    function drawCustom(info){
-      return "<div>Hello "+ info +"</div>";
+    function drawCustom(name){
+      return "<div>Hello "+ name+"</div>";
     }
 
     return {
       restrict: "A",
       template: "",
       scope: {
-        info: '@'      
+        name: '@'      
       },
     controller: function ($scope) {
         // you controller logic goes here
     },
     link: function ($scope, element, attrs) {
         // DOM manipulation and scope access available
-        console.log($scope.info)
-        element.html(drawCustom($scope.info))
+        console.log($scope.name)
+        element.html(drawCustom($scope.name))
     }
   };
 
-    When used <span myCustom="Batman"/>
+    When used <span myCustom name="Batman"/>
 
 ## Leading zeroes in JavaScript
 
