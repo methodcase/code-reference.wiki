@@ -1,0 +1,1 @@
+#Promisify an angular service
