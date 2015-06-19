@@ -1,42 +1,6 @@
 #Welcome to the code-reference wiki!
 The wiki of my every day coding.
 
-## Angular Custom Directives
-    .directive('myCustom', function() {
-
-    function drawCustom(name){
-      return "<div>Hello "+ name+"</div>";
-    }
-
-    return {
-      restrict: "A",
-      template: "",
-      scope: {
-        name: '@'      
-      },
-    controller: function ($scope) {
-        // you controller logic goes here
-    },
-    link: function ($scope, element, attrs) {
-        // DOM manipulation and scope access available
-        console.log($scope.name)
-        element.html(drawCustom($scope.name))
-    }
-    };
-
-    When used <span myCustom name="Batman"/>
-
-## Leading zeroes in JavaScript
-
-    ("0" + "4").slice(-2) //equals 04
-    ("0" + "12").slice(-2) //equals 12
-
-  **Using in a loop**
-
-    for (x=1;x<=24;x++){
-      console.log(("0" + x.toString()).slice(-2);
-    }
-
 ##Webpack
 create an entry.js then type the code below then save.
 
