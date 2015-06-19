@@ -20,4 +20,5 @@
     }
     };
 
-`When used <span myCustom name="Batman"/>`
+**When used **
+`<span myCustom name="Batman"/>`
