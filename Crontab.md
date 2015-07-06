@@ -6,6 +6,6 @@
      month          1-12 (or names, see below)
      day of week    0-7 (0 or 7 is Sun, or use names)
 
-//script runs every 4 hours
+script runs every 4 hours
 
      * */4 * * * /myscript.sh 
