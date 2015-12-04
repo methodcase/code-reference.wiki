@@ -7,7 +7,7 @@
     var ans = arr.filter(function (v) {
       return look.indexOf(v) > -1;
     });
-   console.log(ans);
+    console.log(ans);
 
 #ES6 Solution
 
