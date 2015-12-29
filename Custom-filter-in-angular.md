@@ -13,7 +13,6 @@
 	})
 
 ***
-
     {{'arman' | propername: 'm'}}
 
 Result: Mr. Arman
