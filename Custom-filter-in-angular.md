@@ -18,6 +18,6 @@ To use
 
 Result
 
-    Result: Mr. Arman
+    Mr. Arman
 
 working example here - http://codepen.io/anon/pen/pgNEEp
