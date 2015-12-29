@@ -1,4 +1,4 @@
-## Angular custom filter, that transform a smallcase to a proper name with address if gender is specified.
+## Angular custom filter, that transforms a smallcase to a proper name with address if gender is specified.
 
 	app.filter('propername', function(){
 	  return function(letter, g){
