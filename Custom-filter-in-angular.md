@@ -12,6 +12,8 @@
 	  }
 	})
 
+***
+
     {{'arman' | propername: 'm'}}
 
 working example here - http://codepen.io/anon/pen/pgNEEp
