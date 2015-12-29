@@ -16,4 +16,6 @@
 
     {{'arman' | propername: 'm'}}
 
+Result: Mr. Arman
+
 working example here - http://codepen.io/anon/pen/pgNEEp
