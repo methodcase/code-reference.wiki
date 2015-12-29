@@ -12,9 +12,12 @@
 	  }
 	})
 
-***
+To use
+
     {{'arman' | propername: 'm'}}
 
-Result: Mr. Arman
+Result
+
+    Result: Mr. Arman
 
 working example here - http://codepen.io/anon/pen/pgNEEp
