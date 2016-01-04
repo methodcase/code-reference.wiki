@@ -19,6 +19,7 @@ Result
 
     Mr. Arman
 Or
+
     {{'arman' | propername}}
 
 Result
