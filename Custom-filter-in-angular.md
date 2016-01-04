@@ -25,10 +25,13 @@ Or
 Result
 
     Arman
+
 Or
+
     <ul class="list"> 
       <li ng-repeat="n in names | orderBy: -first">{{n.first | propername}}</li>                 
     </ul>
+
 Result
 
     Arman
