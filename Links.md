@@ -8,6 +8,6 @@ Handling callbacks - [http://blog.vullum.io/javascript-flow-callback-hell-vs-asy
 
 Express w/ HTTPS - [http://blog.ayanray.com/2015/06/adding-https-ssl-to-express-4-x-applications/](http://blog.ayanray.com/2015/06/adding-https-ssl-to-express-4-x-applications/)
 
-React + Webpack - [https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html] (https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html)
+React + ES6 + Webpack - [https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html] (https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html)
 
 Webpack - [https://www.youtube.com/watch?v=WQue1AN93YU] (https://www.youtube.com/watch?v=WQue1AN93YU)
