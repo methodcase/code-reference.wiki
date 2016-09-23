@@ -15,3 +15,6 @@
 
 # Using Promise.resolve()
     Promise.resolve('Lol')
+
+#Flatten Promise
+    
