@@ -1,16 +1,6 @@
 #Welcome to the code-reference wiki!
 The wiki of my every day coding.
 
-##Webpack
-create an entry.js then type the code below then save.
-
-    require ('./angular.js');
-    require ('./angular-ui-router.js');
-
-to create a bundle.js type this command
-
-    webpack ./entry.js bundle.js
-website: [http://webpack.github.io/docs/tutorials/getting-started/](http://webpack.github.io/docs/tutorials/getting-started/)
 ##Node.js http.get callback
 	var http = require('http');
 	var options = {
