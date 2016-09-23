@@ -4,8 +4,7 @@
          resolve('Lol')
       });
     }
-
-   someFunc().then(res => console.log(res))
+    someFunc().then(res => console.log(res))
 
 # Calling a promise inside a loop
     const arr = [1,2,3,4,5]
