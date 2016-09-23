@@ -5,6 +5,8 @@
       });
     }
 
+   someFunc().then(res => console.log(res))
+
 # Calling a promise inside a loop
     Promise.all(arr.map(item => {
       return somePromise();
