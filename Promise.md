@@ -17,4 +17,13 @@
     Promise.resolve('Lol')
 
 #Flatten Promise
-    
+    getUserInfo()
+    .then(info => {
+       return getStatusCode(info) // call getStatusCode promise, then return
+    })
+    .then(status => {
+       return getStatusDetails(status) // call getStatusDetails promise, then return
+    }).
+    then(details => {
+      console.log(details);
+    })
