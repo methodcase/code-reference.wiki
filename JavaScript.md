@@ -1,7 +1,7 @@
 # arr.reduce
-    [1,2,3,4,5].reduce(a,b => return a + b)
+    [1,2,3,4,5].reduce(a,b => return a + b) // returns 15
 
-    [[1,2],[3,4],5].reduce(a,b => return a.concat(b))
+    [[1,2],[3,4],5].reduce(a,b => return a.concat(b)) // flattens the array [1,2,3,4,5]
     
 
 # Leading zeroes
