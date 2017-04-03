@@ -16,7 +16,7 @@
 # Using Promise.resolve()
     Promise.resolve('Lol')
 
-#Flatten Promise
+# Flatten Promise
     getUserInfo()
     .then(info => {
        return getStatusCode(info) // call getStatusCode promise, then return
